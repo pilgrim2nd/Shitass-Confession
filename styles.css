@@ -1,0 +1,80 @@
+body{
+    background-color: #ffe5ec;
+    font-family: Helvetica;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 40px;
+    margin: 0;
+}
+#beg{
+    color: #ff8fab;
+}
+#he{
+    font-family: "Playfair Display";
+}
+#lform{
+    background-color: #ffc2d1;   
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    min-height: 400px;
+    padding: 25px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+#yes{
+    background-color: #ffe5ec;
+    color: #fb6f92;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 18px;
+    margin-top: auto;
+}
+#no{
+    background-color: #ffe5ec;
+    color: red;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+#next{
+    background-color: #ffe5ec;
+    color: red;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 18px;
+    margin: auto;
+}
+
+#forced{
+    background-color: #ffe5ec;
+    color: red;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 18px;
+    margin: auto;
+}
+#break{
+    background-color: #ffe5ec;
+    color: red;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 18px;
+    margin-top: 10px;
+}
+#foot{
+    margin-top: 20px;
+    color: #fb6f92;
+    font-size: 14px;
+}
